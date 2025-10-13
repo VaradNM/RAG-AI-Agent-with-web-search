@@ -1,7 +1,5 @@
 # AI Agent using LangGraph for RAG, Web Search  
 
-![Smart AI Agent Thumbnail](assets/agentBot.png)
-
 🔗 **[Download Project PDF](assets/agentBot.pdf)**
 
 ---
@@ -194,4 +192,5 @@ streamlit run frontend/app.py
 Feel free to open issues or PRs for suggestions, bugs, or enhancements.
 
 > Built with ❤️ using LangGraph, LangChain, Groq, and Streamlit
+
 
